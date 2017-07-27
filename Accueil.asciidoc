@@ -1,0 +1,4 @@
+Cet intranet est concu pour les membres des Associations Départementales de Protection Civile, afin qu'ils puissent efficacement gérer leur partie opérationnelle. L'intranet permet permet entre autres de gérer:
+* * La déclaration des dispositifs de secours
+* * L'annuaire des bénévoles et des directions
+* * Le calcul de la trésorerie basée sur l'activité opérationnelle
